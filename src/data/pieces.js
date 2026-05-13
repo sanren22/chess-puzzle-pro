@@ -1,0 +1,51 @@
+export const PIECES = [
+  {
+    id: 0,
+    code: 'BQ',
+    shape: [[0, 0], [1, 0], [1, 1]],
+    chessCellIndex: 1,
+    chess: { icon: '♛', name: '黑后', color: 'black' },
+  },
+  {
+    id: 1,
+    code: 'BK',
+    shape: [[0, 0], [0, 1], [1, 0], [1, 1]],
+    chessCellIndex: 0,
+    chess: { icon: '♚', name: '黑王', color: 'black' },
+  },
+  {
+    id: 2,
+    code: 'BB',
+    shape: [[0, 0], [0, 1], [1, 0]],
+    chessCellIndex: 2,
+    chess: { icon: '♝', name: '黑象', color: 'black' },
+  },
+  {
+    id: 3,
+    code: 'WR',
+    shape: [[0, 0], [0, 1], [0, 2]],
+    chessCellIndex: 2,
+    chess: { icon: '♖', name: '白车', color: 'white' },
+  },
+  {
+    id: 4,
+    code: 'WK',
+    shape: [[0, 0], [0, 1], [1, 0]],
+    chessCellIndex: 2,
+    chess: { icon: '♔', name: '白王', color: 'white' },
+  },
+  {
+    id: 5,
+    code: 'WB',
+    shape: [[0, 0], [0, 1], [1, 0]],
+    chessCellIndex: 1,
+    chess: { icon: '♗', name: '白象', color: 'white' },
+  },
+  {
+    id: 6,
+    code: 'WN',
+    shape: [[0, 0], [0, 1], [1, 0], [2, 0]],
+    chessCellIndex: 3,
+    chess: { icon: '♘', name: '白马', color: 'white' },
+  },
+];
